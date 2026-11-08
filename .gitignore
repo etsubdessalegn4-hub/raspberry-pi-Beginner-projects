@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Data produced when you run the projects
+temperature_log.csv
+readings.db

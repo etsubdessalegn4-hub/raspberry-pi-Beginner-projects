@@ -1,0 +1,8 @@
+# Projects 1 and 2 (LED, button): gpiozero is preinstalled on Raspberry Pi OS
+gpiozero
+
+# Project 3 (real DHT11 logger)
+adafruit-circuitpython-dht
+
+# Project 4 (dashboard)
+flask
